@@ -1,0 +1,106 @@
+{
+  "note": "Automatic flags are review requests, not confirmed label errors. Confirmed errors require reviewer decisions.",
+  "meta": {
+    "rules": [
+      "ADAPTER_WARNING",
+      "BAD_FRAME_MAP",
+      "BAD_GROUP",
+      "DELETED_FRAME",
+      "DUPLICATE_POINT_ID",
+      "EVENT_DURATION",
+      "EVENT_OVERLAP",
+      "EVENT_RANGE",
+      "EVENT_STATE_CONFLICT",
+      "EVENT_UNKNOWN",
+      "EXPORT_CONFLICT",
+      "EXPORT_COVERAGE",
+      "EYE_AGGREGATE_MISMATCH",
+      "INVALID_COORD",
+      "MISSING_DRIVER",
+      "MISSING_FIELD",
+      "MISSING_POINT_ID",
+      "MULTIPLE_DRIVER",
+      "NO_PERMISSION",
+      "OUTSIDE_REASON",
+      "OUT_OF_FRAME_VISIBLE",
+      "REVIEW_FLAG",
+      "SCHEMA_ENUM",
+      "UNKNOWN_NO_REASON",
+      "VISIBILITY_MIN"
+    ],
+    "guideline_version": "dms-lab-v1.1",
+    "annotation_version": "0c63e8742675,6a6e00f3f0ae,7178fd49e2e6,76b7fdb05d47,e6478f1b2e92,f7f57934c89e",
+    "by_modality": {
+      "synthetic_rgb": 11,
+      "n/a": 2,
+      "simulated_gray": 3
+    },
+    "by_scenario": {
+      "fatigue": 9,
+      "occlusion": 2,
+      "n/a": 2,
+      "distraction": 3
+    },
+    "by_annotator": "n/a (set annotator_id in assignments.csv)"
+  },
+  "units_checked": {
+    "clips": 3,
+    "state_frames": 1440,
+    "state_frames_visible": 1440,
+    "state_frames_unknown_any": 68,
+    "events": 8,
+    "events_confirmed": 2,
+    "events_pending": 2,
+    "landmark_images": 12,
+    "landmark_faces": 12,
+    "landmark_points": 600
+  },
+  "flags_total": 16,
+  "by_severity": {
+    "blocker": 0,
+    "error": 13,
+    "review": 3
+  },
+  "by_rule": {
+    "BAD_GROUP": 5,
+    "EVENT_DURATION": 6,
+    "EVENT_STATE_CONFLICT": 4,
+    "VISIBILITY_MIN": 1
+  },
+  "by_rule_severity": {
+    "BAD_GROUP": {
+      "error": 5
+    },
+    "EVENT_DURATION": {
+      "error": 4,
+      "review": 2
+    },
+    "EVENT_STATE_CONFLICT": {
+      "error": 4
+    },
+    "VISIBILITY_MIN": {
+      "review": 1
+    }
+  },
+  "by_clip": {
+    "g03-c1": 9,
+    "g03-c1r": 1,
+    "g03-c2": 3,
+    "g03-c2r": 1,
+    "g03-c3": 2
+  },
+  "by_modality": {
+    "synthetic_rgb": 11,
+    "n/a": 2,
+    "simulated_gray": 3
+  },
+  "by_scenario": {
+    "fatigue": 9,
+    "occlusion": 2,
+    "n/a": 2,
+    "distraction": 3
+  },
+  "confirmed_errors": 0,
+  "blockers": 0,
+  "accuracy": "not_evaluated"
+}

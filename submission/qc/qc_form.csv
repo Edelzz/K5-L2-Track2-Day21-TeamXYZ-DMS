@@ -1,0 +1,55 @@
+layer,item_id,clip_id,sample_id,result,issue_id,evidence,reviewer,reviewed_at,version
+A,A1,g03-c1,g03-c1-after,pass,,"normalized/states.csv v? qc/after/summary.json: 480 frame state m?i clip, ki?m schema kh?ng b?o l?i.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A2,g03-c1,g03-c1-after,,,"Ch? ??i chi?u tr?c quan ng??ng m? m?t, h? v? nh?m theo guideline.",,,1cd8a9d3deb2
+A,A3,g03-c1,g03-c1-after,,,Ch? so?t tr?c quan c?c frame b? che.,,,1cd8a9d3deb2
+A,A4,g03-c1,g03-c1-after,pass,,manifest/clips.csv khai modality=synthetic_rgb. Ki?m gi? tr? modality ???c ghi trong manifest.,B (??i chi?u export),2026-12-08,1cd8a9d3deb2
+A,A5,g03-c1,g03-c1-after,pass,,"normalized/unknown.csv v? qc/after/issues.csv: ki?m l? do review, kh?ng c? l?i c?u tr?c.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1,g03-c1-after,pass,,normalized/landmarks.csv v? faces.csv: m?i ?nh c? 50 ?i?m v? m?t group ??y ??.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1,g03-c1-after,pass,,qc/agreement.json: 150 ?i?m tr?n ba PNG chung n?m trong dung sai; ph?m vi l? m?u A?D.,B (?o overlap),2026-12-08,1cd8a9d3deb2
+A,A8,g03-c1,g03-c1-after,,,?? ??i chi?u manifest v? quy?n d?ng g?i g03 cho lab. Ch? so?t tr?c quan m?t ch? ??nh.,,,1cd8a9d3deb2
+B,B1,g03-c1,g03-c1-after,pass,,normalized/events.csv: c?c bi?n n?m trong ph?m vi frame 0?479.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B2,g03-c1,g03-c1-after,pass,,"Ki?m k? thu?t: hai ?o?n 0?9 v? 466?479 c? c? partial_event, nh?t qu?n v?i state v? ???c xu?t l? pending. Review b?ng h?nh c?n ch?.",B (??i chi?u export),2026-12-08,1cd8a9d3deb2
+B,B3,g03-c1,g03-c1-after,,,Ch? ki?m bi?n ch?nh x?c tr?n clip cho c?c event ngo?i m?u ??i chi?u A?D.,,,1cd8a9d3deb2
+B,B4,g03-c1,g03-c1-after,,,Ki?m t? ??ng kh?ng b?o xung ??t state?event. Ch? ??i chi?u tr?c quan event thi?u ho?c th?a.,,,1cd8a9d3deb2
+B,B5,g03-c1,g03-c1-after,pass,,qc/agreement.json: ?? gh?p b?n after c1 v?i b?n overlap c1-r2 c?a D tr?n ph?n chung.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B6,g03-c1,g03-c1-after,pass,,"Ki?m k? thu?t: hai ?o?n 0?9 v? 466?479 c? c? partial_event, nh?t qu?n v?i state v? ???c xu?t l? pending. Review b?ng h?nh c?n ch?.",B (??i chi?u export),2026-12-08,1cd8a9d3deb2
+B,B7,g03-c1,g03-c1-after,pass,,normalized/events.csv ???c sinh t? ZIP after theo dms-lab-v1.1.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A6,g03-c1r,g03-c1r-after,pass,,normalized/landmarks.csv v? faces.csv: m?i ?nh c? 50 ?i?m v? m?t group ??y ??.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A7,g03-c1r,g03-c1r-after,,,Ch? ??i chi?u t?a ?? v?i ?nh v? ph?n x? khi c?n.,,,1cd8a9d3deb2
+A,A8,g03-c1r,g03-c1r-after,,,?? ??i chi?u manifest v? quy?n d?ng g?i g03 cho lab. Ch? so?t tr?c quan m?t ch? ??nh.,,,1cd8a9d3deb2
+A,A1,g03-c2,g03-c2-after,pass,,"normalized/states.csv v? qc/after/summary.json: 480 frame state m?i clip, ki?m schema kh?ng b?o l?i.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A2,g03-c2,g03-c2-after,,,"Ch? ??i chi?u tr?c quan ng??ng m? m?t, h? v? nh?m theo guideline.",,,1cd8a9d3deb2
+A,A3,g03-c2,g03-c2-after,,,Ch? so?t tr?c quan c?c frame b? che.,,,1cd8a9d3deb2
+A,A4,g03-c2,g03-c2-after,pass,,manifest/clips.csv khai modality=simulated_gray. Ki?m gi? tr? modality ???c ghi trong manifest.,B (??i chi?u export),2026-12-08,1cd8a9d3deb2
+A,A5,g03-c2,g03-c2-after,pass,,"normalized/unknown.csv v? qc/after/issues.csv: ki?m l? do review, kh?ng c? l?i c?u tr?c.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2,g03-c2-after,pass,,normalized/landmarks.csv v? faces.csv: m?i ?nh c? 50 ?i?m v? m?t group ??y ??.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A7,g03-c2,g03-c2-after,,,Ch? ??i chi?u t?a ?? v?i ?nh v? ph?n x? khi c?n.,,,1cd8a9d3deb2
+A,A8,g03-c2,g03-c2-after,,,?? ??i chi?u manifest v? quy?n d?ng g?i g03 cho lab. Ch? so?t tr?c quan m?t ch? ??nh.,,,1cd8a9d3deb2
+B,B1,g03-c2,g03-c2-after,pass,,normalized/events.csv: c?c bi?n n?m trong ph?m vi frame 0?479.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B2,g03-c2,g03-c2-after,pass,,"normalized/events.csv: phone ? frame 99?128, ?? 30 frame.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B3,g03-c2,g03-c2-after,pass,,B x?c ??nh nh?n ?i?n tho?i ? frame 99?128. Export c? keyframe true t?i 99 v? false t?i 129; gi? true ??n h?t 128.,B (??i chi?u export),2026-12-08,1cd8a9d3deb2
+B,B4,g03-c2,g03-c2-after,,,Ki?m t? ??ng kh?ng b?o xung ??t state?event. Ch? ??i chi?u tr?c quan event thi?u ho?c th?a.,,,1cd8a9d3deb2
+B,B5,g03-c2,g03-c2-after,pass,,ZIP after ?? ??c ???c ?? hai d?ng nh?n c?a clip.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B6,g03-c2,g03-c2-after,pass,,"normalized/unknown.csv v? events.csv: ?? ki?m c?ch xu?t unknown, outside v? partial.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B7,g03-c2,g03-c2-after,pass,,normalized/events.csv ???c sinh t? ZIP after theo dms-lab-v1.1.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A6,g03-c2r,g03-c2r-after,pass,,normalized/landmarks.csv v? faces.csv: m?i ?nh c? 50 ?i?m v? m?t group ??y ??.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A7,g03-c2r,g03-c2r-after,,,Ch? ??i chi?u t?a ?? v?i ?nh v? ph?n x? khi c?n.,,,1cd8a9d3deb2
+A,A8,g03-c2r,g03-c2r-after,,,?? ??i chi?u manifest v? quy?n d?ng g?i g03 cho lab. Ch? so?t tr?c quan m?t ch? ??nh.,,,1cd8a9d3deb2
+A,A1,g03-c3,g03-c3-after,pass,,"normalized/states.csv v? qc/after/summary.json: 480 frame state m?i clip, ki?m schema kh?ng b?o l?i.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A2,g03-c3,g03-c3-after,,,"Ch? ??i chi?u tr?c quan ng??ng m? m?t, h? v? nh?m theo guideline.",,,1cd8a9d3deb2
+A,A3,g03-c3,g03-c3-after,,,Ch? so?t tr?c quan c?c frame b? che.,,,1cd8a9d3deb2
+A,A4,g03-c3,g03-c3-after,pass,,manifest/clips.csv khai modality=synthetic_rgb. Ki?m gi? tr? modality ???c ghi trong manifest.,B (??i chi?u export),2026-12-08,1cd8a9d3deb2
+A,A5,g03-c3,g03-c3-after,pass,,"normalized/unknown.csv v? qc/after/issues.csv: ki?m l? do review, kh?ng c? l?i c?u tr?c.",B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3,g03-c3-after,pass,VISIBILITY_MIN-9db7998239,"Frame ngu?n 178: C x?c nh?n tay che m?t tr?i, gi? ?i?m occluded theo guideline; group v? 50 ?i?m ??y ??.",C,,1cd8a9d3deb2
+A,A7,g03-c3,g03-c3-after,,,Ch? ??i chi?u t?a ?? v?i ?nh v? ph?n x? khi c?n.,,,1cd8a9d3deb2
+A,A8,g03-c3,g03-c3-after,,,?? ??i chi?u manifest v? quy?n d?ng g?i g03 cho lab. Ch? so?t tr?c quan m?t ch? ??nh.,,,1cd8a9d3deb2
+B,B1,g03-c3,g03-c3-after,pass,,normalized/events.csv: c?c bi?n n?m trong ph?m vi frame 0?479.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B2,g03-c3,g03-c3-after,pass,EVENT_DURATION-bdbab9a9af,C x?c nh?n ?o?n nh?m m?t 472?479 ch?m cu?i clip v? gi? partial_event; event n?y ? m?c pending.,C,,1cd8a9d3deb2
+B,B3,g03-c3,g03-c3-after,,,Ch? ki?m bi?n ch?nh x?c tr?n clip cho c?c event ngo?i m?u ??i chi?u A?D.,,,1cd8a9d3deb2
+B,B4,g03-c3,g03-c3-after,,,Ki?m t? ??ng kh?ng b?o xung ??t state?event. Ch? ??i chi?u tr?c quan event thi?u ho?c th?a.,,,1cd8a9d3deb2
+B,B5,g03-c3,g03-c3-after,pass,,ZIP after ?? ??c ???c ?? hai d?ng nh?n c?a clip.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+B,B6,g03-c3,g03-c3-after,pass,EVENT_DURATION-bdbab9a9af,C x?c nh?n ?o?n nh?m m?t 472?479 ch?m cu?i clip v? gi? partial_event; event n?y ? m?c pending.,C,,1cd8a9d3deb2
+B,B7,g03-c3,g03-c3-after,pass,,normalized/events.csv ???c sinh t? ZIP after theo dms-lab-v1.1.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A6,g03-c3r,g03-c3r-after,pass,,normalized/landmarks.csv v? faces.csv: m?i ?nh c? 50 ?i?m v? m?t group ??y ??.,B (ki?m t? ??ng),2026-12-08,1cd8a9d3deb2
+A,A7,g03-c3r,g03-c3r-after,,,Ch? ??i chi?u t?a ?? v?i ?nh v? ph?n x? khi c?n.,,,1cd8a9d3deb2
+A,A8,g03-c3r,g03-c3r-after,,,?? ??i chi?u manifest v? quy?n d?ng g?i g03 cho lab. Ch? so?t tr?c quan m?t ch? ??nh.,,,1cd8a9d3deb2

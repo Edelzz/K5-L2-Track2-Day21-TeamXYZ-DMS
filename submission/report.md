@@ -1,0 +1,26 @@
+# Báo cáo QC Day 21 DMS — g03
+
+Nhóm gán state và event cho ba clip 480 frame ở 30 fps. Mỗi clip có ba ảnh tổng hợp và một ảnh LaPa để gán 50 điểm. Hai thành viên gán độc lập c1 và ba ảnh tổng hợp của c1 để đo đồng thuận.
+
+## Kết quả trước và sau sửa
+
+| Phạm vi kiểm tự động | Frame state | Ảnh / điểm | Error | Review |
+|---|---:|---:|---:|---:|
+| Before | 1.440 | 12 / 600 | 13 | 3 |
+| After | 1.440 | 12 / 600 | 0 | 4 |
+
+Cả hai lượt có 0 blocker. Lượt after còn hai mục review ở biên c1 và hai mục c3 đã được C đối chiếu. [Báo cáo before](qc/before/report.html) · [Báo cáo after](qc/after/report.html)
+
+Trong mẫu before, có 42/1.440 frame mang thuộc tính event mâu thuẫn với state theo các đoạn đã xác nhận, 250/600 điểm thuộc skeleton thiếu group và 5/8 khoảng event xuất ra có lỗi đã được ghi trong log. Mẫu after chưa có lỗi được xác nhận trong ba tầng này. Phép tính đếm theo từng đơn vị của mỗi tầng, với các khoảng event `pending` vẫn nằm trong mẫu rà soát. Cần hoàn tất phân xử để kết luận chất lượng toàn lô.
+
+## Ca khó và xử lý
+
+- **Biên event c1.** Bản đầu có đoạn nhắm mắt đủ ngưỡng nhưng keyframe `true` đặt muộn. Bản sau có event nhắm mắt frame 18–33. Đối chiếu từng frame trong export cho thấy hai đoạn 0–9 (ngáp) và 466–479 (nhắm mắt) có state nhất quán, cờ `partial_event` và trạng thái `pending`. Review trên hình vẫn đang chờ.
+- **Group landmark c2.** Bản đầu có đủ điểm nhưng bốn ảnh thiếu group chung. Bản sau gộp box và bảy skeleton trên từng ảnh, kể cả những cụm mà mọi điểm đều `outside` ở ảnh LaPa. Kiểm lại c2 không còn flag. Event điện thoại 99–128 đủ 30 frame. ZIP state `after` của c2 dùng lại bản `before` vì lượt kiểm riêng không có lỗi video cần sửa.
+- **Điểm bị che và sự kiện ngắn ở c3.** C xác nhận tay che mắt trái ở frame nguồn 178, giữ các điểm ước lượng ở trạng thái `occluded`. C cũng xác nhận đoạn nhắm mắt 472–479 chạm cuối clip và giữ `partial_event`. Hai quyết định đã được đối chiếu với cùng mã flag ở cả hai lượt và ghi trong [review log](qc/review_log.csv).
+
+## Đồng thuận và quyết định
+
+Trên video c1, 69/480 frame (**14,38%**) khác ít nhất một thuộc tính giữa A và D. Trên ba ảnh chung, cả 150 điểm nằm trong dung sai và NME là 0,00419. Hai bản khớp đúng biên event nhắm mắt 18–33. Event duy nhất đủ điều kiện ghép có F1 = 1,0. Phép tính F1 loại các đoạn `pending`. Đây là phép đo đồng thuận giữa hai bản gán. [Kết quả compare](qc/agreement.json)
+
+Quyết định hiện tại là **Hold** cho cả hai lượt. Nhóm còn chờ biên bản phân xử bất đồng A–D và review hai ca biên c1. Để phân xử, cần mở các frame bất đồng trong hai bản gán, đối chiếu bằng chứng theo guideline, ghi quyết định và cập nhật lại phiếu QC. [Quyết định QC](qc/qc_summary.json)
