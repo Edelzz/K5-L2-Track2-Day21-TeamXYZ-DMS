@@ -21,7 +21,7 @@ Trong mẫu before, có 42/1.440 frame mang thuộc tính event mâu thuẫn v�
 
 ## Đồng thuận và quyết định
 
-Trên video c1, 69/480 frame (**14,38%**) khác ít nhất một thuộc tính giữa A và D. Trên ba ảnh chung, cả 150 điểm nằm trong dung sai và NME là 0,00419. Hai bản khớp đúng biên event nhắm mắt 18–33. Event duy nhất đủ điều kiện ghép có F1 = 1,0. Phép tính F1 loại các đoạn `pending`. Đây là phép đo đồng thuận giữa hai bản gán. [Kết quả compare](qc/agreement.json)
+Trên video c1, 69/480 frame (**14,38%**) khác ít nhất một thuộc tính giữa A và D (cụ thể: `eye` đạt đồng thuận 95,57% / kappa 0,813 trên 474 frame cùng 6 frame `unknown` trùng khớp; `mouth` đạt 97,50% / kappa 0,893). Trên ba ảnh chung, cả 150 điểm nằm trong dung sai và NME là 0,00419. Hai bản khớp đúng biên event nhắm mắt 18–33. Event duy nhất đủ điều kiện ghép có F1 = 1,0. Phép tính F1 loại các đoạn `pending`. Đây là phép đo đồng thuận giữa hai bản gán. [Kết quả compare](qc/agreement.json)
 
 Quyết định hiện tại là **Hold** cho cả hai lượt. C đã phân xử xong bất đồng A–D và hai ca biên c1 (xem mục "Phân xử overlap c1"): f0–9 không có ngáp (confirmed, A cần sửa), f466–479 nhắm mắt thật tới cuối clip (false_positive). [Quyết định QC](qc/qc_summary.json)
 
@@ -51,3 +51,10 @@ Quyết định giữ Hold cho tới khi chạy lại xong.
 Nhãn c3 (job state video và job landmark gồm 3 ảnh tổng hợp + ảnh LaPa) được gán với sự hỗ trợ của AI (Claude) theo sự đồng ý của mentor.
 
 Thành viên C đã review và chịu trách nhiệm kết quả.
+
+## Hạn chế
+
+- **Dữ liệu tổng hợp và thời lượng mẫu ngắn:** Ba clip (`16 s`, `480` frame ở 30 fps) và chín ảnh tổng hợp dùng nhân vật hoạt hình (`synthetic_rgb` / `simulated_gray`), chưa phản ánh nhiễu cảm biến, chói sáng hay ảnh hồng ngoại (`NIR`) trong cabin thật; ba ảnh LaPa là ảnh đời thường ngoài xe. Thời lượng 16 s cũng chưa đủ để đánh giá chỉ số mệt mỏi dài hạn (như PERCLOS 60 s).
+- **Kiểm tra tự động không thay thế nhãn chuẩn (`accuracy: not_evaluated`):** `dms_lab check` chỉ kiểm tra schema, topology và nhất quán state–event nội bộ. Việc lượt `after` đạt `0 error` không đồng nghĩa độ chính xác tuyệt đối so với gold của giảng viên (nhóm không có gold trong gói đề).
+- **Phạm vi đo đồng thuận và trạng thái `Hold` hiện tại:** Overlap chỉ thực hiện bởi hai thành viên (A và D) trên `g03-c1` và ba ảnh tổng hợp, chưa đo chéo `c2`, `c3` hay ảnh LaPa. Trong `agreement.json`, `cohen_kappa` của `head` và `phone_event` là `null` do chỉ có một lớp (`front` / `false`), còn `gaze` loại `31` frame `unknown` phía A nên chỉ so trên `449/480` frame. Sau phân xử của C vẫn còn ba đoạn trên `c1` (`f0–9`, `f71–85`, `f188–193`) cần A sửa và các ô đối chiếu trực quan còn trống trong `qc_form.csv`, nên quyết định QC vẫn giữ ở mức **Hold**.
+- **Nhạy cảm ở ranh giới ngưỡng và quy ước trái–phải:** Phần lớn trong `69/480` frame lệch A–D phát sinh ở ranh giới `open`/`half`/`closed` (`f17, 34, 71–85, 237, 241, 345, 365`) và nhầm trái/phải theo ảnh khi nhắm một mắt (`f188–193`), cho thấy cần thêm ví dụ neo trực quan trước khi gán hàng loạt.
