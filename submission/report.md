@@ -24,3 +24,30 @@ Trong mẫu before, có 42/1.440 frame mang thuộc tính event mâu thuẫn v�
 Trên video c1, 69/480 frame (**14,38%**) khác ít nhất một thuộc tính giữa A và D. Trên ba ảnh chung, cả 150 điểm nằm trong dung sai và NME là 0,00419. Hai bản khớp đúng biên event nhắm mắt 18–33. Event duy nhất đủ điều kiện ghép có F1 = 1,0. Phép tính F1 loại các đoạn `pending`. Đây là phép đo đồng thuận giữa hai bản gán. [Kết quả compare](qc/agreement.json)
 
 Quyết định hiện tại là **Hold** cho cả hai lượt. Nhóm còn chờ biên bản phân xử bất đồng A–D và review hai ca biên c1. Để phân xử, cần mở các frame bất đồng trong hai bản gán, đối chiếu bằng chứng theo guideline, ghi quyết định và cập nhật lại phiếu QC. [Quyết định QC](qc/qc_summary.json)
+
+## Phân xử overlap c1 (reviewer C)
+
+Trước phân xử: event F1 = 1.0; landmark NME = 0.0042 (150/150 điểm đạt); state lệch 69/480 frame (14.38%).
+
+C đã xem trực tiếp từng frame của video g03-c1 tại các đoạn lệch. Kết luận:
+
+| Frame | Trường | A | D | Video | Đúng |
+|---|---|---|---|---|---|
+| 0-9 | mouth, yawn_event | yawn, true | closed, false | miệng khép, không ngáp | D |
+| 17, 34, 237, 241, 345 | eye | half | open | mắt hé | A |
+| 365 | eye | open | half | mắt mở | A |
+| 71-85 | eye | open | closed | nhắm 15 frame (<16 nên event=false), f70 và f86-87 là half | D |
+| 188-193 | eye_left, eye_right | open, closed | closed, open | mắt bên trái ảnh nhắm (trái/phải theo ảnh) -> eye=unknown + review_reason=asymmetric | D |
+| 283-284 | mouth | closed | talk | miệng khép, f285 mới bắt đầu nói | A |
+
+review_log: dòng 17 (c1 yawn f0-9) = confirmed; dòng 18 (c1 eyes_closed f466-479, chạm cuối clip) = false_positive.
+
+Việc còn lại: A sửa 3 đoạn (f0-9, f71-85 kèm f70 và f86-87, f188-193) trên CVAT rồi export lại after; B chạy lại normalize, check, compare.
+
+Quyết định giữ Hold cho tới khi chạy lại xong.
+
+## Ghi chú về việc dùng AI
+
+Nhãn c3 (job state video và job landmark gồm 3 ảnh tổng hợp + ảnh LaPa) được gán với sự hỗ trợ của AI (Claude) theo sự đồng ý của mentor.
+
+Thành viên C đã review và chịu trách nhiệm kết quả.
