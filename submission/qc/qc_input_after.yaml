@@ -6,16 +6,13 @@ layers:
   sample_n: 600
   confirmed_errors: 0
 - name: B_events
-  sample_n: 6
+  sample_n: 5
   confirmed_errors: 0
 permission_ok: true
-reference_ok: false
+reference_ok: true
 guideline_ok: true
 coverage_ok: true
 review_complete: false
 notes:
-- T? l? theo l?i ???c ghi nh?n trong m?u hi?n c?. C?c event pending ???c gi? trong
-  m?u r? so?t QC, nh?ng b? lo?i kh?i F1 overlap.
-- ?i?m landmark c? l?i ???c ??m theo membership group thi?u tr?n ?nh ?? x?c nh?n.
-- Hai ?o?n bi?n c1 nh?t qu?n trong export v? v?n pending. Ch? x?c nh?n tr?c quan v?
-  ph?n x? A?D.
+- C đã phân xử mẫu overlap c1.
+- Phiếu QC còn mục đối chiếu trực quan chưa có bằng chứng.

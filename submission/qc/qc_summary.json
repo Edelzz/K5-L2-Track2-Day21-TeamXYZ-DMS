@@ -25,7 +25,7 @@
   "after": {
     "decision": "Hold",
     "reasons": [
-      "no adjudicated reference / gold for the sample"
+      "coverage insufficient or review not complete"
     ],
     "rates": {
       "A_state_frames": {
@@ -39,7 +39,7 @@
         "rate": 0.0
       },
       "B_events": {
-        "n": 6,
+        "n": 5,
         "confirmed_errors": 0,
         "rate": 0.0
       }

@@ -1,6 +1,6 @@
 {
-  "reference": "work/closeout/after",
-  "prediction": "work/closeout/overlap",
+  "reference": "work/closeout-final/after",
+  "prediction": "work/audit-20261208-102901/overlap",
   "intersect": true,
   "note": "If the reference is another annotator (not adjudicated gold) this is AGREEMENT, not accuracy.",
   "states": {
@@ -9,103 +9,98 @@
         "n": 480,
         "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
-        "agreement": 0.94375,
-        "macro_f1": 0.8632292308720078,
+        "agreement": 0.98125,
+        "macro_f1": 0.9324435046914233,
         "per_class_f1": {
-          "closed": 0.7586206896551725,
-          "half": 0.8636363636363635,
-          "open": 0.9674306393244874
+          "closed": 1.0,
+          "half": 0.8085106382978724,
+          "open": 0.9888198757763974
         },
         "per_class_recall": {
           "closed": 1.0,
-          "half": 0.7916666666666666,
-          "open": 0.9479905437352246
+          "half": 0.7037037037037037,
+          "open": 0.9974937343358395
         },
-        "cohen_kappa": 0.7702127659574467,
+        "cohen_kappa": 0.9334872979214779,
         "confusion": {
-          "closed->closed": 33,
+          "closed->closed": 54,
           "half->half": 19,
-          "half->open": 5,
-          "open->closed": 21,
+          "half->open": 8,
           "open->half": 1,
-          "open->open": 401
+          "open->open": 398
         }
       },
       "eye_right": {
         "n": 480,
         "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
-        "agreement": 0.94375,
-        "macro_f1": 0.8632292308720078,
+        "agreement": 0.98125,
+        "macro_f1": 0.9324982421417225,
         "per_class_f1": {
-          "closed": 0.7586206896551724,
-          "half": 0.8636363636363635,
-          "open": 0.9674306393244874
+          "closed": 1.0,
+          "half": 0.8085106382978724,
+          "open": 0.988984088127295
         },
         "per_class_recall": {
-          "closed": 0.8461538461538461,
-          "half": 0.7916666666666666,
-          "open": 0.9616306954436451
+          "closed": 1.0,
+          "half": 0.7037037037037037,
+          "open": 0.9975308641975309
         },
-        "cohen_kappa": 0.7695754213782803,
+        "cohen_kappa": 0.9288256227758005,
         "confusion": {
-          "closed->closed": 33,
-          "closed->open": 6,
+          "closed->closed": 48,
           "half->half": 19,
-          "half->open": 5,
-          "open->closed": 15,
+          "half->open": 8,
           "open->half": 1,
-          "open->open": 401
+          "open->open": 404
         }
       },
       "eye": {
         "n": 474,
         "excluded_ref_unknown": 6,
         "unknown_agreement": 6,
-        "agreement": 0.9556962025316456,
-        "macro_f1": 0.8843115916829971,
+        "agreement": 0.9810126582278481,
+        "macro_f1": 0.9324435046914233,
         "per_class_f1": {
-          "closed": 0.8148148148148148,
-          "half": 0.8636363636363635,
-          "open": 0.9744835965978129
+          "closed": 1.0,
+          "half": 0.8085106382978724,
+          "open": 0.9888198757763974
         },
         "per_class_recall": {
           "closed": 1.0,
-          "half": 0.7916666666666666,
-          "open": 0.9616306954436451
+          "half": 0.7037037037037037,
+          "open": 0.9974937343358395
         },
-        "cohen_kappa": 0.81328081035453,
+        "cohen_kappa": 0.92870751027775,
         "confusion": {
-          "closed->closed": 33,
+          "closed->closed": 48,
           "half->half": 19,
-          "half->open": 5,
-          "open->closed": 15,
+          "half->open": 8,
           "open->half": 1,
-          "open->open": 401
+          "open->open": 398
         }
       },
       "mouth": {
         "n": 480,
         "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
-        "agreement": 0.975,
-        "macro_f1": 0.9342909412568855,
+        "agreement": 0.9958333333333333,
+        "macro_f1": 0.9873072160306203,
         "per_class_f1": {
-          "closed": 0.985645933014354,
+          "closed": 0.9976359338061466,
           "talk": 0.9642857142857143,
-          "yawn": 0.8529411764705882
+          "yawn": 1.0
         },
         "per_class_recall": {
-          "closed": 0.9951690821256038,
+          "closed": 0.9952830188679245,
           "talk": 1.0,
-          "yawn": 0.7435897435897436
+          "yawn": 1.0
         },
-        "cohen_kappa": 0.8928930045743612,
+        "cohen_kappa": 0.9807414540202215,
         "confusion": {
-          "closed->closed": 412,
+          "closed->closed": 422,
           "closed->talk": 2,
           "talk->talk": 27,
-          "yawn->closed": 10,
           "yawn->yawn": 29
         }
       },
@@ -127,8 +122,8 @@
         }
       },
       "gaze": {
-        "n": 449,
-        "excluded_ref_unknown": 31,
+        "n": 434,
+        "excluded_ref_unknown": 46,
         "unknown_agreement": 0,
         "agreement": 1.0,
         "macro_f1": 1.0,
@@ -140,27 +135,24 @@
         },
         "cohen_kappa": null,
         "confusion": {
-          "road->road": 449
+          "road->road": 434
         }
       },
       "yawn_event": {
         "n": 480,
         "excluded_ref_unknown": 0,
         "unknown_agreement": 0,
-        "agreement": 0.9791666666666666,
-        "macro_f1": 0.4947368421052632,
+        "agreement": 1.0,
+        "macro_f1": 1.0,
         "per_class_f1": {
-          "false": 0.9894736842105264,
-          "true": 0.0
+          "false": 1.0
         },
         "per_class_recall": {
-          "false": 1.0,
-          "true": 0.0
+          "false": 1.0
         },
-        "cohen_kappa": 0.0,
+        "cohen_kappa": null,
         "confusion": {
-          "false->false": 470,
-          "true->false": 10
+          "false->false": 480
         }
       },
       "eyes_closed_event": {
@@ -203,8 +195,8 @@
       }
     },
     "frames": 480,
-    "frames_any_error": 69,
-    "frame_error_rate": 0.14375
+    "frames_any_error": 62,
+    "frame_error_rate": 0.12916666666666668
   },
   "events": {
     "tp": 1,
@@ -238,7 +230,7 @@
     "false_positives": [],
     "false_negatives": [],
     "excluded": {
-      "ref_pending": 2,
+      "ref_pending": 1,
       "pred_pending": 1
     },
     "tiou_threshold": 0.5,
