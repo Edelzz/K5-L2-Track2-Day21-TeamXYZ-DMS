@@ -23,7 +23,7 @@ Trong mẫu before, có 42/1.440 frame mang thuộc tính event mâu thuẫn v�
 
 Trên video c1, 69/480 frame (**14,38%**) khác ít nhất một thuộc tính giữa A và D. Trên ba ảnh chung, cả 150 điểm nằm trong dung sai và NME là 0,00419. Hai bản khớp đúng biên event nhắm mắt 18–33. Event duy nhất đủ điều kiện ghép có F1 = 1,0. Phép tính F1 loại các đoạn `pending`. Đây là phép đo đồng thuận giữa hai bản gán. [Kết quả compare](qc/agreement.json)
 
-Quyết định hiện tại là **Hold** cho cả hai lượt. C đã phân xử xong bất đồng A–D và hai ca biên c1 (xem mục "Phân xử overlap c1"): f0–9 không có ngáp (confirmed, A cần sửa), f466–479 nhắm mắt thật tới cuối clip (false_positive). Để phân xử, cần mở các frame bất đồng trong hai bản gán, đối chiếu bằng chứng theo guideline, ghi quyết định và cập nhật lại phiếu QC. [Quyết định QC](qc/qc_summary.json)
+Quyết định hiện tại là **Hold** cho cả hai lượt. C đã phân xử xong bất đồng A–D và hai ca biên c1 (xem mục "Phân xử overlap c1"): f0–9 không có ngáp (confirmed, A cần sửa), f466–479 nhắm mắt thật tới cuối clip (false_positive). [Quyết định QC](qc/qc_summary.json)
 
 ## Phân xử overlap c1 (reviewer C)
 
